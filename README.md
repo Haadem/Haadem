@@ -40,12 +40,15 @@ Look up a Norwegian address—or try the **Bergen City Hall** example—to explo
 Public activity appears here when available. You can also browse my [repositories](https://github.com/Haadem?tab=repositories) and [stars](https://github.com/Haadem?tab=stars).
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [acailic/ai-engineer-path](https://github.com/acailic/ai-engineer-path)<br>
-2. ⭐ Starred [666ghj/MiroFish](https://github.com/666ghj/MiroFish)<br>
+1. ⭐ Starred [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>
+2. ⭐ Starred [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>
+3. ⭐ Starred [pbakaus/impeccable](https://github.com/pbakaus/impeccable)<br>
+4. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)<br>
+5. ⭐ Starred [acailic/ai-engineer-path](https://github.com/acailic/ai-engineer-path)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Updated 30 Nov 2026 UTC
+Updated 2 Dec 2026 UTC
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
