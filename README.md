@@ -44,11 +44,10 @@ Public activity appears here when available. You can also browse my [repositorie
 2. ⭐ Starred [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>
 3. ⭐ Starred [pbakaus/impeccable](https://github.com/pbakaus/impeccable)<br>
 4. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)<br>
-5. ⭐ Starred [acailic/ai-engineer-path](https://github.com/acailic/ai-engineer-path)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Updated 26 Dec 2026 UTC
+Updated 27 Dec 2026 UTC
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
